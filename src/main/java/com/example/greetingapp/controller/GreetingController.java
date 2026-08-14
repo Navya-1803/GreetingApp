@@ -1,5 +1,6 @@
 package com.example.greetingapp.controller;
 
+import com.example.greetingapp.model.Greeting;
 import com.example.greetingapp.service.GreetingService;
 import org.springframework.web.bind.annotation.*;
 
@@ -17,6 +18,11 @@ public class GreetingController {
     public String getGreeting(@RequestParam(required = false) String firstName,
                               @RequestParam(required = false) String lastName) {
         return greetingService.getGreeting(firstName, lastName);
+    }
+
+    @PostMapping
+    public Greeting saveGreeting(@RequestBody Greeting greeting) {
+        return greetingService.saveGreeting(greeting.getMessage());
     }
 
 }
