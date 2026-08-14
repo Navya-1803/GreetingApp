@@ -4,6 +4,8 @@ import com.example.greetingapp.model.Greeting;
 import com.example.greetingapp.repository.GreetingRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 public class GreetingService {
 
@@ -36,6 +38,10 @@ public class GreetingService {
     public Greeting findGreetingById(Integer id) {
         return greetingRepository.findById(id)
                 .orElse(null);
+    }
+
+    public List<Greeting> findAllGreetings() {
+        return greetingRepository.findAllGreetings();
     }
 
 }

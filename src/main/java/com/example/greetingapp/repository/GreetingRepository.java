@@ -24,4 +24,8 @@ public class GreetingRepository {
                 .filter(g -> g.getId().equals(id))
                 .findFirst();
     }
+
+    public List<Greeting> findAllGreetings() {
+        return greetings;
+    }
 }
