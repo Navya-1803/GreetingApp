@@ -29,4 +29,11 @@ public class GreetingRepository {
         return greetings;
     }
 
+    public void deleteById(Integer id) {
+        Optional<Greeting> greeting = findById(id);
+        if (greeting.isPresent()) {
+            greetings.remove(greeting.get());
+        }
+    }
+
 }

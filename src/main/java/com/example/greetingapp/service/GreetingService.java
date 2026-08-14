@@ -50,4 +50,8 @@ public class GreetingService {
         return greeting;
     }
 
+    public void deleteGreeting(Integer id) {
+        greetingRepository.deleteById(id);
+    }
+
 }

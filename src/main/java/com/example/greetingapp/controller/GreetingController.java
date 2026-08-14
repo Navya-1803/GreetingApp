@@ -42,4 +42,9 @@ public class GreetingController {
         return greetingService.updateGreeting(id, greeting.getMessage());
     }
 
+    @DeleteMapping("/{id}")
+    public void deleteGreeting(@PathVariable Integer id) {
+        greetingService.deleteGreeting(id);
+    }
+
 }
