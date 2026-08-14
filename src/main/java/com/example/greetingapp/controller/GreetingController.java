@@ -1,28 +1,35 @@
 package com.example.greetingapp.controller;
 
+import com.example.greetingapp.service.GreetingService;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("/api/greet")
+@RequestMapping("/greeting")
 public class GreetingController {
+
+    private final GreetingService greetingService;
+
+    public GreetingController(GreetingService greetingService) {
+        this.greetingService = greetingService;
+    }
 
     @GetMapping
     public String getGreeting(){
-        return "{\"message\": \"Hello from GET\"}";
+        return greetingService.getGreeting();
     }
 
     @PostMapping
     public String postGreeting(){
-        return "{\"message\": \"Hello from POST\"}";
+        return greetingService.getGreeting();
     }
 
     @PutMapping
     public String putGreeting(){
-        return "{\"message\": \"Hello from PUT\"}";
+        return greetingService.getGreeting();
     }
 
     @DeleteMapping
     public String deleteGreeting(){
-        return "{\"message\": \"Hello from DELETE\"}";
+        return greetingService.getGreeting();
     }
 }
