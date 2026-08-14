@@ -2,6 +2,7 @@ package com.example.greetingapp.model;
 
 public class Greeting {
 
+    private Integer id;
     private String message;
 
     public Greeting(){
@@ -18,5 +19,17 @@ public class Greeting {
 
     public void setMessage(String message) {
         this.message = message;
+    }
+
+    public Greeting(Integer id, String message) {
+        this.id = id;
+        this.message = message;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+    public Integer getId() {
+        return id;
     }
 }

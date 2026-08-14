@@ -33,4 +33,9 @@ public class GreetingService {
         return greetingRepository.save(greeting);
     }
 
+    public Greeting findGreetingById(Integer id) {
+        return greetingRepository.findById(id)
+                .orElse(null);
+    }
+
 }

@@ -25,4 +25,9 @@ public class GreetingController {
         return greetingService.saveGreeting(greeting.getMessage());
     }
 
+    @GetMapping("/{id}")
+    public Greeting getGreetingById(@PathVariable Integer id) {
+        return greetingService.findGreetingById(id);
+    }
+
 }
