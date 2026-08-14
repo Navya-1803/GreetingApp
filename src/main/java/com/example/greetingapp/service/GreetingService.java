@@ -44,4 +44,10 @@ public class GreetingService {
         return greetingRepository.findAllGreetings();
     }
 
+    public Greeting updateGreeting(Integer id, String message) {
+        Greeting greeting = findGreetingById(id);
+        greeting.setMessage(message);
+        return greeting;
+    }
+
 }

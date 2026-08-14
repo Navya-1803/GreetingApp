@@ -37,4 +37,9 @@ public class GreetingController {
         return greetingService.findAllGreetings();
     }
 
+    @PutMapping("/{id}")
+    public Greeting updateGreeting(@PathVariable Integer id, @RequestBody Greeting greeting) {
+        return greetingService.updateGreeting(id, greeting.getMessage());
+    }
+
 }

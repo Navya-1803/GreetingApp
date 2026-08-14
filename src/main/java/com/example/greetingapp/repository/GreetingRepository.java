@@ -28,4 +28,5 @@ public class GreetingRepository {
     public List<Greeting> findAllGreetings() {
         return greetings;
     }
+
 }
